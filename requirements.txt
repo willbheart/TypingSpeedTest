@@ -1,1 +1,9 @@
-Pillow>=9.0.0
+# Требования для проекта тестирования скорости печати
+# Python 3.6+ required
+
+# No external dependencies required for basic functionality
+# Tkinter is included in standard Python distribution
+
+# For future enhancements:
+# numpy>=1.21.0
+# matplotlib>=3.5.0

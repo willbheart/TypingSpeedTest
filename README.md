@@ -1,52 +1,80 @@
-# Watermark Desktop Application
+# Тест скорости печати ⌨️
 
-A Python desktop application for adding watermarks to images using Tkinter and Pillow.
+Приложение для тестирования и улучшения скорости печати на русском языке, написанное на Python с использованием Tkinter.
 
-## Features
+![Python](https://img.shields.io/badge/Python-3.6+-blue.svg)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-- Add text watermarks with custom font, size, and color
-- Add image watermarks with opacity control
-- Multiple watermark positions (top-left, top-right, bottom-left, bottom-right, center)
-- Real-time preview
-- Support for common image formats (JPG, PNG, BMP, GIF)
+## 🚀 Возможности
 
-## Installation
+- 📊 **Измерение скорости печати** в словах в минуту (WPM)
+- 🎯 **Расчет точности** в процентах
+- ⏱️ **Таймер** с отображением времени выполнения
+- 🏆 **Система рекордов** с сохранением результатов
+- 📝 **Различные тексты** для разнообразия тренировок
+- 🎨 **Интуитивный интерфейс** на русском языке
 
-1. Clone the repository:
+## 📦 Установка
+
+1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/yourusername/ImageWatermarkApp.git
+git clone https://github.com/your-username/typing-speed-test.git
+cd typing-speed-test
 ```
-2. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-3. Run the application:
+2. Убедитесь, что у вас установлен Python 3.6 или выше
+3. Запустите приложение:
 ```bash
 python main.py
 ```
 
-## Usage
+## 🎮 Использование
 
-1. Select an image to watermark
-2. Choose between text or image watermark
-3. Configure watermark settings
-4. Preview the result
-5. Save the watermarked image
+1. Нажмите кнопку "Начать тест"
+2. Печатайте текст, показанный в верхней области
+3. Следите за своей статистикой в реальном времени:
+- Скорость (WPM) - слова в минуту
+- Точность - процент правильных символов
+- Время - прошедшее время теста
+- Прогресс - процент завершения текста
+- После завершения теста результаты сохранятся в таблице рекордов
 
-## Project Structure
+## 🏆 Нормативы скорости печати
+
+- Новичок: 20-40 WPM
+- Средний уровень: 40-60 WPM
+- Опытный: 60-80 WPM
+- Профессионал: 80-100+ WPM
+
+## 🛠️ Технологии
+
+- Python 3.6+ - основной язык программирования
+- Tkinter - графический интерфейс
+- JSON - хранение данных рекордов
+- ООП - объектно-ориентированная архитектура
+
+## 📁 Структура проекта
 
 ```text
-ImageWatermarkApp/
-├── main.py                 # Main application entry point
-├── gui.py                  # GUI implementation
-├── image_processor.py      # Image processing logic
-├── watermark_strategies.py # Watermark strategies
-├── requirements.txt        # Dependencies
-└── README.md               # This file
+typing-speed-test/
+├── main.py              # Главный файл приложения
+├── models/              # Модели данных
+│   ├── typing_test.py   # Логика тестирования
+│   └── high_scores.py   # Управление рекордами
+├── views/               # Пользовательский интерфейс
+│   ├── main_window.py   # Главное окно
+│   └── widgets.py       # Кастомные виджеты
+└── utils/               # Вспомогательные модули
+    ├── constants.py     # Константы и настройки
+    └── helpers.py       # Вспомогательные функции
 ```
 
-## Technologies Used
+## 🎯 Цели проекта
 
-- Python 3.x
-- Tkinter (GUI)
-- Pillow (Image processing)
+- Помочь пользователям улучшить навыки печати
+- Предоставить удобный инструмент для практики
+- Демонстрация возможностей Tkinter и ООП в Python
+
+## 👨‍💻 Автор
+
+[willbheart] - [willbheart@gmail.com]
